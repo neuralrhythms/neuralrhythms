@@ -50,7 +50,7 @@ Curious about who I am beyond the screen and keyboard?
 I document my travels, photography, paintings, and other creative pursuits at:
 
 <p align="left">
-  <a href="https://www.neuralrhythms.pages.dev" target="_blank">
+  <a href="https://neuralrhythms.pages.dev" target="_blank">
     <img src="https://img.shields.io/badge/Neural%20Rhythms-Visit%20Website-4B5563?style=for-the-badge" alt="Neural Rhythms">
   </a>
 </p>
